@@ -1,0 +1,1 @@
+All pages of the wiki are made, edited, and maintained by the community and our staff, please respect them and the rules to keep our community nice and safe.
