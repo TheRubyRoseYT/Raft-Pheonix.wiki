@@ -29,3 +29,5 @@ address bar and click _**raft**_ in _**common > Raft > mods**_
 -_**Paste the file**_, Simply paste the file that you`ve
 copied into youre current folder.
 ----------------------------------------------------
+----------------------------------------------------
+----------------------------------------------------
