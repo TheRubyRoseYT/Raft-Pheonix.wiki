@@ -17,7 +17,7 @@ or WinRAR to unzip the files, besides most
 windows computers have a default ZIP extractor.
 - https://www.rarlab.com/download.htm
 - https://www.winzip.com/en/download/winzip/
-----------------------------------------------------
+
 -_**Copy the file**_, Simply copy the file that you've
 unzipped using youre program of choice, Now
 go into the raft mod loader (That you have
@@ -25,7 +25,7 @@ previously installed) and open Mods Folder or
 _**C:\Program Files (x86)\Steam\steamapps\common\Raft\mods**_,
 Now that that's done you must use the
 address bar and click _**raft**_ in _**common > Raft > mods**_
-----------------------------------------------------
+
 -_**Paste the file**_, Simply paste the file that you`ve
 copied into youre current folder.
 ----------------------------------------------------
